@@ -1,0 +1,17 @@
+.DS_Store
+*.xcodeproj
+*.xcworkspace
+build/
+DerivedData/
+.build/
+.swiftpm/
+*.ipa
+
+# KHÔNG BAO GIỜ commit các file này
+*.p12
+*.mobileprovision
+*.pem
+*.cer
+.env
+
+.vscode/
